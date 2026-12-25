@@ -2,6 +2,12 @@ body {
     margin: 0;
 }
 
+/* HEADER */
+.header {
+    border: 1px solid red;
+}
+
+/* LOGO STYLES */
 .logo-wrapper {
     padding: 25px 0;
     text-align: center;
@@ -13,4 +19,35 @@ body {
 
 .logo {
     display: block;
+}
+
+/* HEADER NAVIGATION */
+.nav {
+    padding: 1px 0;
+    margin-top: 25px;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.nav__list {
+    border-top: 1px solid #fff;
+    border-bottom: 1px solid #fff;
+}
+
+.nav__item {
+    height: 52px;
+    line-height: 52px;
+    margin: 0 30px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.nav__link {
+    color: #323232;
+    padding: 4px 20px;
+}
+
+.nav__link:hover {
+    color: #fff;
+    background-color: #fe3c5c;
 }
